@@ -35,7 +35,7 @@
     ],
     "weather.season": "winter",
     "weather.quality": "low",
-    "weather.amountPerSecond": 10,
+    "weather.amountPerSecond": 3,
     "weather.fallSpeed": 0.8,
     "weather.pileUp": false,
     "weather.variation": 0.2,
