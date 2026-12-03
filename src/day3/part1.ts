@@ -11,7 +11,6 @@ const squareCount = calculateSquares(grid);
 
 console.log(squareCount);
 
-
 function calculateSquares(grid: string[][]): number {
     let squareCount = 0;
 
